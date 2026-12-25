@@ -1,0 +1,242 @@
+[
+  [
+    "c1",
+    "JavaScript từ cơ bản đến nâng cao",
+    "Lập trình",
+    "Trung cấp",
+    "Nguyễn Minh Khang",
+    699000,
+    999000,
+    4.9,
+    3240,
+    1820,
+    "2026-10-30",
+    "javascript",
+    [
+      "JavaScript",
+      "ES6+",
+      "Web Development"
+    ],
+    "Xây dựng nền tảng JavaScript vững chắc, thành thạo DOM, bất đồng bộ và phát triển dự án website thực tế."
+  ],
+  [
+    "c2",
+    "Thiết kế UI/UX chuyên nghiệp với Figma",
+    "Thiết kế",
+    "Cơ bản",
+    "Trần Ngọc Anh",
+    549000,
+    790000,
+    4.8,
+    2870,
+    1460,
+    "2026-11-05",
+    "design",
+    [
+      "Figma",
+      "UI Design",
+      "UX Research"
+    ],
+    "Học thiết kế giao diện, nghiên cứu trải nghiệm người dùng và xây dựng prototype trực quan."
+  ],
+  [
+    "c3",
+    "Digital Marketing thực chiến từ A–Z",
+    "Marketing",
+    "Cơ bản",
+    "Lê Hoàng Nam",
+    799000,
+    1190000,
+    4.9,
+    5210,
+    1980,
+    "2026-09-18",
+    "marketing",
+    [
+      "Digital Marketing",
+      "SEO",
+      "Ads"
+    ],
+    "Lập chiến lược marketing đa kênh, tối ưu nội dung, quảng cáo và đo lường kết quả."
+  ],
+  [
+    "c4",
+    "Phân tích dữ liệu với Python & Pandas",
+    "Dữ liệu",
+    "Trung cấp",
+    "Phạm Thanh Hà",
+    899000,
+    1290000,
+    4.8,
+    2180,
+    1640,
+    "2026-11-08",
+    "python",
+    [
+      "Python",
+      "Pandas",
+      "Data Analytics"
+    ],
+    "Thực hành làm sạch, trực quan hóa và phân tích dữ liệu để hỗ trợ quyết định."
+  ],
+  [
+    "c5",
+    "ReactJS: Xây dựng ứng dụng hiện đại",
+    "Lập trình",
+    "Nâng cao",
+    "Nguyễn Minh Khang",
+    999000,
+    1490000,
+    4.9,
+    3060,
+    2040,
+    "2026-10-18",
+    "react",
+    [
+      "ReactJS",
+      "Frontend",
+      "JavaScript"
+    ],
+    "Thực hành component, state, hooks, routing và kiến trúc ứng dụng React."
+  ],
+  [
+    "c6",
+    "Content Marketing và kể chuyện thương hiệu",
+    "Marketing",
+    "Cơ bản",
+    "Mai Khánh Linh",
+    429000,
+    649000,
+    4.7,
+    1840,
+    930,
+    "2026-11-01",
+    "content",
+    [
+      "Content",
+      "Branding",
+      "Storytelling"
+    ],
+    "Lên ý tưởng nội dung, xây dựng giọng thương hiệu và triển khai chiến dịch sáng tạo."
+  ],
+  [
+    "c7",
+    "SQL và trực quan hóa dữ liệu với Power BI",
+    "Dữ liệu",
+    "Trung cấp",
+    "Vũ Anh Tuấn",
+    749000,
+    1090000,
+    4.8,
+    1735,
+    1500,
+    "2026-10-02",
+    "data",
+    [
+      "SQL",
+      "Power BI",
+      "BI"
+    ],
+    "Từ truy vấn dữ liệu đến mô hình hóa và xây dựng dashboard quản trị."
+  ],
+  [
+    "c8",
+    "Tiếng Anh giao tiếp trong công việc",
+    "Ngoại ngữ",
+    "Cơ bản",
+    "Đỗ Mỹ Duyên",
+    389000,
+    599000,
+    4.7,
+    4690,
+    1260,
+    "2026-10-22",
+    "english",
+    [
+      "English",
+      "Communication",
+      "Career"
+    ],
+    "Cải thiện phản xạ giao tiếp, trình bày ý tưởng và viết email công việc."
+  ],
+  [
+    "c9",
+    "Product Management: Tư duy sản phẩm",
+    "Kinh doanh",
+    "Trung cấp",
+    "Trần Quốc Bảo",
+    829000,
+    1250000,
+    4.6,
+    1125,
+    1380,
+    "2026-09-26",
+    "business",
+    [
+      "Product",
+      "Agile",
+      "Roadmap"
+    ],
+    "Tìm hiểu discovery, xây roadmap, ưu tiên backlog và đo lường giá trị sản phẩm."
+  ],
+  [
+    "c10",
+    "Nhiếp ảnh và chỉnh màu Lightroom",
+    "Thiết kế",
+    "Cơ bản",
+    "Hoàng Minh Đức",
+    459000,
+    690000,
+    4.8,
+    2345,
+    1020,
+    "2026-11-02",
+    "photo",
+    [
+      "Photography",
+      "Lightroom",
+      "Visual"
+    ],
+    "Học bố cục, ánh sáng, phơi sáng và chỉnh màu ảnh có phong cách."
+  ],
+  [
+    "c11",
+    "Ứng dụng AI trong học tập và công việc",
+    "Công nghệ AI",
+    "Cơ bản",
+    "Bùi Đức Trí",
+    599000,
+    899000,
+    4.9,
+    6300,
+    1120,
+    "2026-11-10",
+    "ai",
+    [
+      "AI",
+      "Prompting",
+      "Automation"
+    ],
+    "Sử dụng công cụ AI hiệu quả, xây quy trình làm việc thông minh và có trách nhiệm."
+  ],
+  [
+    "c12",
+    "Excel nâng cao cho phân tích kinh doanh",
+    "Kinh doanh",
+    "Nâng cao",
+    "Nguyễn Thảo Vy",
+    649000,
+    950000,
+    4.7,
+    1890,
+    1420,
+    "2026-08-29",
+    "excel",
+    [
+      "Excel",
+      "Dashboard",
+      "Business"
+    ],
+    "Sử dụng hàm nâng cao, PivotTable, Power Query và báo cáo tự động."
+  ]
+]

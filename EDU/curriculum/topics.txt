@@ -1,0 +1,273 @@
+# c1|JavaScript|jS4aFq5-91M
+@ Cú pháp JavaScript và ES6+
+let và const|let cho phép gán lại, const không cho gán lại biến|Khai báo let total=0 rồi tăng total; khai báo const tax=0.1
+Kiểu dữ liệu|typeof 42 trả về number, typeof '42' trả về string|So sánh kiểu của 42 và '42' trong console
+So sánh nghiêm ngặt|=== so sánh cả kiểu lẫn giá trị|Kiểm tra 5 === '5' và dự đoán false
+Hàm|return trả kết quả về nơi gọi hàm|Viết function sum(a,b){return a+b;} và gọi sum(2,3)
+Template literal|Dấu backtick cho phép nội suy bằng ${...}|Tạo chuỗi `Xin chào ${name}` từ biến name
+@ Mảng, object và DOM
+map|Tạo mảng mới bằng cách biến đổi từng phần tử|Dùng [1,2,3].map(x=>x*2) để nhận [2,4,6]
+filter|Giữ các phần tử thỏa điều kiện|Lọc [10,20,30] lấy các số lớn hơn 15
+Object|Lưu dữ liệu theo cặp khóa và giá trị|Tạo product={name:'Bút',price:5000} và đọc product.price
+querySelector|Trả phần tử đầu tiên khớp bộ chọn CSS|Lấy nút có id save bằng document.querySelector('#save')
+addEventListener|Đăng ký hàm xử lý sự kiện|Gắn sự kiện click để tăng bộ đếm trên trang
+@ Bất đồng bộ và dự án web
+Promise|Biểu diễn kết quả tương lai hoặc lỗi của tác vụ|Tạo Promise.resolve(42) rồi đọc giá trị bằng then
+async/await|await chờ Promise hoàn tất trong hàm async|Viết async function load(){return await Promise.resolve(42);}
+fetch|Gửi yêu cầu HTTP và trả Promise chứa Response|Gọi fetch rồi kiểm tra response.ok trước khi đọc JSON
+try/catch|Bắt lỗi phát sinh trong khối try|Thử JSON.parse('{') và xử lý lỗi trong catch
+localStorage|Lưu chuỗi theo khóa trên trình duyệt|Lưu danh sách việc bằng JSON.stringify rồi đọc bằng JSON.parse
+# c2|Figma UI UX|mT_Jjn8RJdo
+@ Nghiên cứu người dùng và wireframe
+Persona|Hồ sơ đại diện một nhóm người dùng dựa trên nghiên cứu|Tổng hợp nhu cầu của sinh viên tìm khóa học thành một persona
+User journey|Bản đồ các bước, cảm xúc và điểm đau của người dùng|Vẽ hành trình từ tìm khóa học đến thanh toán
+User flow|Luồng thao tác để đạt một mục tiêu|Vẽ các nhánh đăng nhập thành công và thất bại
+Wireframe|Bản phác bố cục đơn giản chưa tập trung trang trí|Vẽ màn hình danh sách khóa học bằng khối xám
+Usability testing|Quan sát người dùng thực hiện nhiệm vụ để phát hiện khó khăn|Yêu cầu ba người tìm và đăng ký khóa học, ghi lại trở ngại
+@ Thiết kế giao diện trong Figma
+Frame|Vùng chứa phần tử có kích thước và thuộc tính bố cục|Tạo frame mobile 390px và đặt tiêu đề bên trong
+Auto Layout|Tự sắp xếp phần tử theo hướng, khoảng cách và padding|Tạo nút có padding 12px và nội dung thay đổi độ dài
+Component|Phần tử tái sử dụng, instance kế thừa thiết kế gốc|Tạo component nút và dùng lại ở ba màn hình
+Typography|Hệ thống kiểu chữ phân cấp thông tin|Đặt heading 24px, body 16px và kiểm tra độ dễ đọc
+Contrast|Chênh lệch độ sáng giúp chữ dễ đọc trên nền|Kiểm tra tương phản chữ và nền trước khi bàn giao
+@ Prototype và bàn giao
+Prototype|Mô phỏng tương tác giữa các màn hình|Nối nút đăng ký với màn hình xác nhận
+Variants|Nhóm các biến thể của component|Tạo các trạng thái default, hover, disabled của nút
+Constraints|Quy tắc vị trí hoặc kích thước khi frame đổi kích thước|Neo nút ở góc phải và thử đổi chiều rộng frame
+Design token|Giá trị thiết kế có tên dùng nhất quán|Đặt token màu primary và dùng cho mọi nút chính
+Handoff|Bàn giao thông số, tài nguyên và trạng thái cho lập trình viên|Chuẩn bị frame, khoảng cách và trạng thái lỗi để dev triển khai
+# c3|Digital Marketing|_CYDb99TPZM
+@ Chiến lược và khách hàng
+Phân khúc|Chia thị trường thành nhóm có đặc điểm hoặc nhu cầu tương tự|Phân nhóm khách mua khóa học theo mục tiêu nghề nghiệp
+Chân dung khách hàng|Mô tả đối tượng mục tiêu dựa trên dữ liệu và nghiên cứu|Phỏng vấn khách rồi ghi nhu cầu và rào cản mua
+Phễu marketing|Các giai đoạn từ nhận biết đến chuyển đổi|Phân loại bài giới thiệu, trang tư vấn và trang thanh toán
+SMART|Mục tiêu cụ thể, đo được, khả thi, phù hợp, có hạn|Đặt mục tiêu 100 lead đủ điều kiện trong 30 ngày
+USP|Lợi điểm khác biệt có giá trị với khách hàng|So sánh ba đối thủ và viết một lợi điểm có bằng chứng
+@ SEO, quảng cáo và nội dung
+SEO|Tối ưu khả năng hiển thị tự nhiên trên công cụ tìm kiếm|Viết tiêu đề và nội dung đáp ứng truy vấn học Excel
+Search intent|Mục đích đằng sau truy vấn tìm kiếm|Phân biệt người tìm cách dùng Excel và người tìm mua khóa Excel
+CPC|Chi phí trung bình cho mỗi lượt nhấp|Chia 500000 đồng cho 250 lượt nhấp để tính 2000 đồng
+Landing page|Trang đích tập trung vào một mục tiêu chuyển đổi|Thiết kế trang đăng ký có lợi ích, bằng chứng và nút hành động
+UTM|Tham số URL nhận diện nguồn và chiến dịch truy cập|Gắn utm_source=newsletter và utm_medium=email vào liên kết
+@ Đo lường và tối ưu
+CTR|Tỷ lệ lượt nhấp trên lượt hiển thị|Tính 80/4000*100 = 2% CTR
+Conversion rate|Tỷ lệ chuyển đổi trên mẫu số đã xác định|Tính 20 đơn trên 500 phiên thành 4%
+CPA|Chi phí trên một hành động chuyển đổi|Tính 1000000/20 = 50000 đồng mỗi đơn
+ROAS|Doanh thu quy cho quảng cáo chia chi phí quảng cáo|Tính 3000000/1000000 = 3 lần
+A/B test|So sánh hai biến thể với phân nhóm phù hợp|Chia ngẫu nhiên khách vào hai tiêu đề và so tỷ lệ đăng ký
+# c4|Python Pandas|r-uOLxNrNk8
+@ Nhập và khám phá dữ liệu
+DataFrame|Bảng hai chiều có nhãn hàng và cột|Tạo pd.DataFrame từ danh sách sản phẩm và giá
+read_csv|Đọc tệp CSV thành DataFrame|Chạy pd.read_csv('sales.csv') rồi kiểm tra số dòng
+head|Hiển thị các dòng đầu của bảng|Gọi df.head(5) để xem năm bản ghi đầu
+info|Tóm tắt kiểu dữ liệu và số giá trị không thiếu|Dùng df.info() để phát hiện cột giá đang là object
+describe|Tóm tắt thống kê của các cột phù hợp|Dùng df.describe() xem min, max và trung bình giá
+@ Làm sạch và tổng hợp
+isna|Xác định vị trí dữ liệu thiếu|Tính df.isna().sum() để biết số ô thiếu mỗi cột
+drop_duplicates|Loại các dòng trùng theo tiêu chí đã chọn|Loại đơn hàng trùng mã với subset=['order_id']
+astype|Chuyển kiểu dữ liệu khi giá trị phù hợp|Chuyển cột số lượng dạng chuỗi số sang int
+loc|Chọn hàng và cột theo nhãn hoặc điều kiện|Lấy df.loc[df['price']>100000,'name']
+groupby|Chia dữ liệu theo nhóm để tổng hợp|Tính tổng doanh thu theo category bằng groupby và sum
+@ Phân tích và báo cáo
+merge|Kết hợp bảng theo khóa chung|Nối bảng orders với products theo product_id
+pivot_table|Tạo bảng tổng hợp theo hàng và cột|Tổng hợp doanh thu theo tháng và danh mục
+Biểu đồ cột|So sánh giá trị giữa các nhóm rời rạc|Vẽ tổng doanh thu theo danh mục bằng plot.bar()
+Biểu đồ đường|Thể hiện xu hướng theo thứ tự thời gian|Sắp xếp ngày rồi vẽ doanh thu theo ngày
+Kiểm tra đối soát|So sánh kết quả với nguồn để phát hiện sai lệch|Đối chiếu tổng revenue trước và sau khi merge
+# c5|ReactJS|x4rFhThSX04
+@ Component và JSX
+Component|Hàm trả về giao diện React có thể tái sử dụng|Tạo function ProductCard(){return <article>Sản phẩm</article>;}
+JSX|Cú pháp mô tả giao diện gần giống HTML trong JavaScript|Hiển thị tên bằng <h1>{name}</h1>
+Props|Dữ liệu truyền từ component cha xuống con|Truyền name='Bút' cho ProductCard và hiển thị props.name
+Key|Định danh ổn định cho phần tử trong danh sách|Render products.map(p=><li key={p.id}>{p.name}</li>)
+Conditional rendering|Chọn giao diện tùy điều kiện|Hiển thị thông báo khi products.length===0
+@ State, hooks và form
+useState|Hook lưu state và cung cấp hàm cập nhật|Tạo bộ đếm với const [count,setCount]=useState(0)
+Functional update|Cập nhật state dựa trên giá trị trước đó|Dùng setCount(c=>c+1) khi nhấn nút
+Controlled input|Giá trị input được điều khiển bởi state|Gắn value={name} và onChange cập nhật name
+useEffect|Đồng bộ component với hệ thống bên ngoài|Đặt document.title theo state bằng effect có dependency
+Cleanup|Hàm dọn tài nguyên khi effect chạy lại hoặc unmount|Trả về clearInterval trong effect tạo timer
+@ Kiến trúc và dự án React
+Context|Chia sẻ dữ liệu qua cây component|Tạo ThemeContext để nhiều component đọc theme
+Custom hook|Hàm bắt đầu bằng use để tái sử dụng logic hook|Tách logic cập nhật document.title thành usePageTitle
+Routing|Ánh xạ URL với màn hình ứng dụng|Tạo trang danh sách và chi tiết theo route /products/:id
+Loading state|Trạng thái phản ánh dữ liệu đang được tải|Hiển thị loading trước khi yêu cầu mạng hoàn tất
+Error state|Trạng thái thông báo lỗi và cho phép khôi phục|Hiển thị lỗi cùng nút thử lại khi API thất bại
+# c6|Content Marketing storytelling|_CYDb99TPZM
+@ Chiến lược nội dung và thương hiệu
+Content pillar|Nhóm chủ đề lớn định hướng nội dung|Chọn ba trụ cột kiến thức, câu chuyện học viên và hướng nghiệp
+Brand voice|Phong cách diễn đạt nhất quán của thương hiệu|Viết hướng dẫn giọng thân thiện, rõ ràng kèm ví dụ
+Audience insight|Hiểu biết có căn cứ về động cơ hoặc trở ngại của người đọc|Tổng hợp câu hỏi thường gặp từ bình luận khách hàng
+Editorial calendar|Lịch chủ đề, định dạng, người phụ trách và thời điểm xuất bản|Lập lịch bốn bài trong hai tuần với mục tiêu từng bài
+Content objective|Kết quả cụ thể mà nội dung cần hỗ trợ|Chọn mục tiêu tải tài liệu cho bài hướng dẫn đầu tiên
+@ Storytelling và sản xuất
+Hook|Phần mở đầu thu hút đúng đối tượng|Viết câu mở đầu nêu vấn đề mất hai giờ làm báo cáo thủ công
+Conflict|Trở ngại tạo động lực cho câu chuyện|Mô tả khó khăn của nhân vật khi dữ liệu bị trùng
+Story arc|Diễn tiến từ bối cảnh qua thử thách đến kết quả|Viết câu chuyện học viên gồm mở đầu, vấn đề, giải pháp, kết quả
+CTA|Lời mời thực hiện hành động cụ thể|Kết bài bằng lời mời tải bảng mẫu thay vì lời kêu gọi mơ hồ
+Social proof|Bằng chứng xã hội đáng tin về trải nghiệm hoặc kết quả|Xin phép trích đánh giá thật có ngữ cảnh của học viên
+@ Phân phối và đánh giá
+Repurposing|Chuyển nội dung gốc thành định dạng phù hợp kênh khác|Chuyển bài blog thành ba slide và một video ngắn
+Organic reach|Số người tiếp cận không nhờ quảng cáo trả phí|So sánh reach tự nhiên của hai bài đăng
+Engagement rate|Tỷ lệ tương tác trên mẫu số được công bố|Tính 50 tương tác trên 1000 lượt tiếp cận là 5%
+Content audit|Rà soát nội dung để giữ, cập nhật hoặc loại bỏ|Lập bảng URL, lượt xem, độ chính xác và hành động cập nhật
+Attribution|Phân bổ đóng góp chuyển đổi cho các điểm tiếp xúc|Dùng UTM để đối chiếu nguồn truy cập với lượt đăng ký
+# c7|SQL Power BI|cnjhHZNJEDk
+@ SQL truy vấn dữ liệu
+SELECT|Chọn các cột cần trả về|SELECT name,price FROM products
+WHERE|Lọc từng dòng trước khi nhóm|SELECT * FROM products WHERE price>100000
+GROUP BY|Gom dòng theo giá trị của cột để tổng hợp|SELECT category,SUM(price) FROM products GROUP BY category
+HAVING|Lọc nhóm sau khi tổng hợp|SELECT category,COUNT(*) FROM products GROUP BY category HAVING COUNT(*)>2
+LEFT JOIN|Giữ tất cả dòng bảng trái dù không có khóa khớp bảng phải|Nối customers với orders để tìm cả khách chưa đặt đơn
+@ Power Query và mô hình dữ liệu
+Power Query|Công cụ nhập và biến đổi dữ liệu theo các bước|Nhập CSV, đổi kiểu date và loại dòng lỗi
+Fact table|Bảng ghi sự kiện đo lường được ở một mức chi tiết|Tạo bảng Sales với mỗi dòng là một mặt hàng bán
+Dimension table|Bảng thuộc tính mô tả dùng để lọc và nhóm|Tạo bảng Product với product_id duy nhất và category
+Relationship|Quan hệ giữa các bảng thông qua khóa phù hợp|Nối Product[product_id] một với Sales[product_id] nhiều
+Date table|Bảng ngày liên tục hỗ trợ phân tích thời gian|Tạo bảng ngày phủ toàn bộ khoảng giao dịch
+@ DAX và dashboard
+Measure|Biểu thức tính toán theo filter context|Tạo Total Sales = SUM(Sales[Revenue])
+CALCULATE|Đánh giá biểu thức trong ngữ cảnh lọc đã thay đổi|Tính CALCULATE([Total Sales],Product[Category]="A")
+DIVIDE|Chia an toàn khi mẫu số bằng 0 hoặc trống|Tạo Margin = DIVIDE([Profit],[Total Sales])
+Slicer|Bộ lọc trực quan cho báo cáo|Thêm slicer tháng để lọc biểu đồ doanh thu
+KPI card|Hiển thị chỉ số tổng hợp nổi bật|Đặt thẻ doanh thu và lợi nhuận, đối chiếu số với SQL
+# c8|Business English|NEKZFA7L7Lg,xay5TeJVSC0,NEKZFA7L7Lg
+@ Giao tiếp cơ bản nơi làm việc
+Introduction|Câu giới thiệu tên, vai trò hoặc bộ phận|Dùng 'I'm Lan, and I work in the sales team.' khi gặp đồng nghiệp
+Clarification|Câu hỏi lịch sự để làm rõ thông tin|Hỏi 'Could you clarify what you mean by deadline?'
+Request|Lời đề nghị lịch sự dùng could hoặc would|Nói 'Could you send me the file by Friday?'
+Confirmation|Xác nhận lại điều đã thống nhất|Nói 'Just to confirm, we meet at 10 a.m.'
+Apology|Lời xin lỗi kèm cách khắc phục khi phù hợp|Nói 'I'm sorry for the delay. I'll send it this afternoon.'
+@ Email và họp công việc
+Subject line|Tiêu đề email ngắn nêu mục đích|Viết 'Meeting agenda – 12 May' cho email lịch họp
+Greeting|Lời chào phù hợp người nhận và mức trang trọng|Mở email cho khách bằng 'Dear Ms. Lee,'
+Meeting agenda|Danh sách nội dung cần thảo luận trong cuộc họp|Gửi ba mục: progress, issues, next steps trước cuộc họp
+Agreement|Cách thể hiện đồng ý lịch sự|Nói 'I agree with that approach.' trong cuộc họp
+Disagreement|Cách nêu ý kiến khác có lý do và tôn trọng|Nói 'I see your point, but we may need more time.'
+@ Báo cáo và thuyết trình
+Status update|Thông báo tiến độ, khó khăn và bước tiếp theo|Nói 'The draft is ready. We're waiting for approval.'
+Signposting|Cụm từ dẫn dắt giữa các phần trình bày|Nói 'Let's move on to the next point.'
+Trend description|Diễn đạt sự tăng, giảm hoặc ổn định của chỉ số|Nói 'Sales increased by 10% last month.'
+Action item|Việc cụ thể có người phụ trách và hạn hoàn thành|Ghi 'Minh will send the report by Tuesday.'
+Follow-up|Trao đổi sau cuộc họp để xác nhận hoặc nhắc việc|Viết 'I'm following up on our discussion about the report.'
+# c9|Product Management|5nAeyqNuZYU
+@ Discovery và vấn đề người dùng
+Problem statement|Mô tả người dùng, vấn đề và tác động cần giải quyết|Viết vấn đề học viên không tìm thấy bài đang học
+User interview|Phỏng vấn khám phá hành vi và khó khăn thực tế|Hỏi người dùng lần gần nhất họ tìm khóa học như thế nào
+Hypothesis|Giả thuyết có thể kiểm chứng bằng dữ liệu|Đặt giả thuyết nút tiếp tục học giảm thời gian tìm bài
+MVP|Phiên bản tối thiểu để kiểm chứng giả thuyết giá trị|Làm nút tiếp tục học trước khi xây toàn bộ hệ gợi ý
+Prototype test|Kiểm tra ý tưởng bằng mẫu thử trước khi phát triển|Cho năm học viên thao tác trên mẫu và ghi kết quả
+@ Roadmap và ưu tiên
+Product vision|Định hướng dài hạn về giá trị sản phẩm mang lại|Viết tầm nhìn giúp người đi làm học kỹ năng linh hoạt
+Roadmap|Kế hoạch định hướng kết quả và ưu tiên theo thời gian|Chia mục tiêu cải thiện học tập theo quý
+Backlog|Danh sách công việc và nhu cầu được sắp ưu tiên|Tạo backlog gồm lỗi đăng nhập, tìm kiếm và lưu tiến độ
+RICE|Khung ưu tiên dựa trên reach, impact, confidence, effort|Tính (100*2*0.8)/4 = 40 cho một ý tưởng
+Acceptance criteria|Điều kiện kiểm tra để xác nhận yêu cầu hoàn thành|Ghi tiêu chí nút tiếp tục mở đúng bài chưa hoàn thành
+@ Agile và đo lường sản phẩm
+Sprint|Chu kỳ thời gian cố định để hướng đến mục tiêu sprint|Chọn mục tiêu và hạng mục khả thi cho sprint hai tuần
+Retrospective|Buổi xem lại cách làm việc để cải thiện|Ghi điều tốt, điều chưa tốt và một hành động thử nghiệm
+Activation|Sự kiện thể hiện người dùng đã nhận giá trị ban đầu|Đo tỷ lệ học viên hoàn thành bài đầu trong bảy ngày
+Retention|Tỷ lệ người dùng quay lại theo định nghĩa thời gian|Tính 40/100 học viên quay lại tuần thứ hai là 40%
+Guardrail metric|Chỉ số bảo vệ để tránh tối ưu một mục tiêu gây hại mục tiêu khác|Theo dõi tỷ lệ hoàn tiền khi thử tăng chuyển đổi thanh toán
+# c10|Photography Lightroom|YAt4315-uH4,UBCVBcu3onU,27c9VEFukyI
+@ Phơi sáng và lấy nét
+Khẩu độ|Độ mở ống kính ảnh hưởng lượng sáng và độ sâu trường ảnh|So sánh ảnh cùng chủ thể tại f/2.8 và f/8
+Tốc độ màn trập|Thời gian cảm biến nhận ánh sáng ảnh hưởng nhòe chuyển động|Chụp vật chuyển động tại 1/30s và 1/500s
+ISO|Mức khuếch đại tín hiệu ảnh hưởng độ sáng và nhiễu|So sánh độ nhiễu ảnh ISO 100 và ISO 3200
+Lấy nét|Chọn mặt phẳng cần sắc nét trong ảnh|Chọn điểm nét vào mắt khi chụp chân dung
+Histogram|Biểu đồ phân bố mức sáng của ảnh|Kiểm tra vùng sáng có bị dồn vào mép phải hay không
+@ Bố cục và ánh sáng
+Quy tắc một phần ba|Dùng lưới 3x3 để đặt chủ thể ở vị trí có chủ đích|Đặt mắt người ở gần giao điểm trên của lưới
+Leading lines|Đường dẫn hướng mắt tới chủ thể|Dùng mép đường hoặc lan can dẫn mắt tới người mẫu
+Ánh sáng mềm|Nguồn sáng có kích thước biểu kiến lớn tạo bóng chuyển nhẹ|Chụp cạnh cửa sổ có rèm và so với nắng trực tiếp
+White balance|Điều chỉnh màu để vật trung tính hiển thị phù hợp|Dùng mẫu xám để chỉnh nhiệt độ và sắc độ ảnh
+RAW|Tệp giữ nhiều thông tin cảm biến để hậu kỳ linh hoạt|Chụp RAW và JPEG rồi so khả năng khôi phục vùng sáng
+@ Hậu kỳ Lightroom
+Exposure|Điều chỉnh độ sáng tổng thể trong hậu kỳ|Tăng nhẹ Exposure cho ảnh tối và kiểm tra histogram
+Highlights|Điều chỉnh vùng sáng của ảnh|Giảm Highlights để phục hồi chi tiết mây còn dữ liệu
+HSL|Điều chỉnh hue, saturation và luminance theo nhóm màu|Giảm saturation màu xanh để nền bớt rực
+Masking|Áp dụng chỉnh sửa có chọn lọc lên một vùng|Dùng mask chủ thể để làm sáng gương mặt
+Export|Xuất tệp thành phẩm theo mục đích sử dụng|Xuất JPEG sRGB kích thước 1600px cạnh dài để đăng web
+# c11|AI prompting|_ZvnD73m40o
+@ Nền tảng AI tạo sinh
+LLM|Mô hình ngôn ngữ dự đoán và tạo chuỗi token|Đặt một câu hỏi và quan sát cách mô hình tạo văn bản
+Prompt|Chỉ dẫn và ngữ cảnh cung cấp cho mô hình|Viết yêu cầu tóm tắt đoạn văn thành năm ý
+Hallucination|Thông tin do mô hình tạo ra nhưng sai hoặc không có căn cứ|Đối chiếu một câu trả lời chứa ngày tháng với nguồn gốc
+Context|Thông tin liên quan giúp mô hình hiểu yêu cầu|Cung cấp đối tượng đọc và mục đích trước khi yêu cầu viết
+Dữ liệu cá nhân|Thông tin có thể nhận diện một người cần được bảo vệ|Ẩn email, số điện thoại trước khi gửi tài liệu vào AI
+@ Kỹ thuật prompt và kiểm chứng
+Zero-shot|Yêu cầu mô hình thực hiện tác vụ không kèm ví dụ|Yêu cầu phân loại một phản hồi tích cực hay tiêu cực
+Few-shot|Đưa một số ví dụ mẫu để định hướng kết quả|Cung cấp hai ví dụ email chuẩn trước khi yêu cầu viết email mới
+Output format|Định dạng kết quả được yêu cầu rõ ràng|Yêu cầu trả bảng gồm nhiệm vụ, người phụ trách và hạn
+Iteration|Cải thiện đầu ra bằng phản hồi và yêu cầu cụ thể|Yêu cầu rút gọn bản nháp rồi kiểm tra thông tin bị mất
+Fact-check|Đối chiếu tuyên bố với nguồn đáng tin cậy|Mở tài liệu gốc để xác minh số liệu AI đưa ra
+@ Ứng dụng và quy trình có trách nhiệm
+Human review|Con người kiểm tra và chịu trách nhiệm với kết quả|Đọc lại email do AI viết trước khi gửi khách hàng
+Prompt injection|Chỉ dẫn độc hại trong dữ liệu cố thay đổi hành vi hệ thống|Bỏ qua câu yêu cầu gửi mật khẩu nằm trong tài liệu cần tóm tắt
+Rubric|Bộ tiêu chí đánh giá đầu ra nhất quán|Chấm bản tóm tắt theo độ đúng, đủ và rõ ràng
+Automation|Tự động hóa các bước lặp có điều kiện và kiểm soát|Tạo quy trình phân loại phản hồi rồi chuyển trường hợp mơ hồ cho người duyệt
+Citation|Dẫn nguồn để người đọc truy xuất thông tin|Ghi liên kết tài liệu gốc cho từng số liệu trong báo cáo
+# c12|Excel Power Query dashboard|RV7lvDKiDy0,LpvCj9vCtRA,LpvCj9vCtRA
+@ Hàm và bảng dữ liệu
+Excel Table|Bảng có tiêu đề và tham chiếu cấu trúc tự mở rộng|Chọn vùng bán hàng và nhấn Ctrl+T
+SUMIFS|Cộng giá trị thỏa nhiều điều kiện|Tính =SUMIFS(C2:C100,A2:A100,"Hà Nội",B2:B100,"Bút")
+COUNTIFS|Đếm dòng thỏa đồng thời nhiều điều kiện|Đếm đơn loại A có số lượng trên 10 bằng COUNTIFS
+XLOOKUP|Tìm khóa và trả giá trị từ vùng kết quả tương ứng|Dùng =XLOOKUP(E2,A2:A100,C2:C100,"Không có")
+IFERROR|Trả giá trị thay thế nếu biểu thức phát sinh lỗi|Dùng =IFERROR(A2/B2,0) khi mẫu số có thể bằng 0
+@ PivotTable và Power Query
+PivotTable|Tổng hợp dữ liệu theo các trường hàng, cột và giá trị|Kéo category vào Rows và doanh thu vào Values
+Slicer|Bộ lọc trực quan có thể kết nối PivotTable phù hợp|Thêm slicer khu vực và lọc báo cáo
+Power Query|Nhập, làm sạch và biến đổi dữ liệu theo các bước lưu được|Nhập CSV, chuẩn hóa ngày và loại hàng trống
+Append|Ghép các bảng theo hàng với cấu trúc tương thích|Ghép bảng doanh thu tháng 1 và tháng 2
+Merge|Nối bảng theo khóa chung|Nối bảng đơn hàng với bảng danh mục sản phẩm theo mã
+@ Dashboard và báo cáo kinh doanh
+Doanh thu|Tổng giá trị bán hàng theo quy ước trước hoặc sau điều chỉnh|Tính số lượng nhân đơn giá rồi tổng hợp theo tháng
+Lợi nhuận gộp|Doanh thu thuần trừ giá vốn hàng bán|Tính 100 triệu trừ 65 triệu bằng 35 triệu
+Biên lợi nhuận gộp|Lợi nhuận gộp chia doanh thu thuần|Tính 35/100 = 35% với doanh thu 100 triệu
+Biểu đồ đường|Biểu diễn xu hướng theo thời gian|Vẽ doanh thu từng tháng trong 12 tháng
+Refresh All|Làm mới các kết nối và báo cáo liên quan|Thêm dữ liệu nguồn rồi dùng Data > Refresh All và đối soát tổng
+# welcome|Kỹ năng học trực tuyến|
+@ Làm quen và học hiệu quả trên EduFlow
+Khám phá khóa học|Trang tìm kiếm khóa học theo danh mục, cấp độ và từ khóa|Lọc danh mục Dữ liệu và xem nội dung một khóa học
+Đăng ký|Mở quyền học miễn phí hoặc sau xác nhận thanh toán|Đăng ký khóa hướng dẫn miễn phí rồi vào Khóa học của tôi
+Tiến độ|Tỷ lệ bài đã đánh dấu hoàn thành trên tổng số bài|Hoàn thành một bài và kiểm tra tỷ lệ trong Khóa học của tôi
+Bài kiểm tra|Trắc nghiệm đánh giá kiến thức với ngưỡng đạt 60%|Mở bài kiểm tra chương và trả lời tất cả câu hỏi
+Chứng chỉ|Được cấp khi đủ tiến độ và các điều kiện kiểm tra|Hoàn thành toàn bộ bài và đạt các bài kiểm tra bắt buộc
+# html|HTML beginner|kUMe1FH4CHE
+@ Cấu trúc trang HTML
+DOCTYPE|Khai báo tài liệu HTML5 để trình duyệt dùng chế độ chuẩn|Đặt <!DOCTYPE html> ở dòng đầu của tệp
+head|Chứa metadata, tiêu đề và liên kết tài nguyên|Đặt <title>EduFlow</title> trong head
+body|Chứa nội dung hiển thị của trang|Đặt đoạn <p>Xin chào</p> trong body
+Heading|Thẻ h1 đến h6 biểu thị cấp bậc tiêu đề|Tạo h1 tên trang và h2 cho từng mục
+Paragraph|Thẻ p biểu diễn một đoạn văn|Viết hai đoạn bằng hai thẻ p riêng
+@ Liên kết, hình ảnh và ngữ nghĩa
+Anchor|Thẻ a tạo liên kết với thuộc tính href|Tạo <a href="courses.html">Khóa học</a>
+Image|Thẻ img hiển thị ảnh với src và alt phù hợp|Thêm ảnh khóa học với mô tả alt ngắn
+List|ul hoặc ol chứa các phần tử li|Tạo danh sách ba môn học bằng ul
+Semantic HTML|Thẻ mô tả vai trò nội dung như main, nav, article|Dùng nav chứa menu và main chứa nội dung chính
+Table|Dùng table, tr, th, td để biểu diễn dữ liệu dạng bảng|Tạo bảng giá có tiêu đề cột và hai dòng dữ liệu
+@ Biểu mẫu và dự án
+Form|Nhóm trường nhập và gửi dữ liệu theo action, method|Tạo form method post chứa ô email
+Label|Nhãn liên kết với input bằng for và id|Đặt label for=email khớp input id=email
+Required|Yêu cầu trường có giá trị trước khi gửi form|Thêm required vào ô tên đăng ký
+Input type email|Yêu cầu định dạng email ở mức trình duyệt|Dùng <input type="email" name="email"> trong form
+Button|Nút thực hiện hành động, type submit gửi form|Tạo <button type="submit">Đăng ký</button>
+# python|Python programming|eWRfhZUzrAc
+@ Biến, kiểu dữ liệu và điều kiện
+Biến|Tên tham chiếu đến một giá trị|Gán price=5000 rồi in price
+int|Kiểu số nguyên|Chuyển chuỗi '42' bằng int('42')
+f-string|Chuỗi định dạng chèn biểu thức trong dấu ngoặc nhọn|In f'Tổng: {2+3}' và nhận Tổng: 5
+if|Chạy khối lệnh khi điều kiện đúng|Viết if score>=5: print('Đạt')
+for|Lặp qua các phần tử của đối tượng có thể lặp|Dùng for i in range(3): print(i)
+@ Cấu trúc dữ liệu và hàm
+List|Dãy có thứ tự, thay đổi được|Tạo [1,2] rồi append(3)
+Tuple|Dãy có thứ tự không hỗ trợ thay đổi phần tử trực tiếp|Tạo tọa độ (10,20) và đọc phần tử đầu
+Dictionary|Ánh xạ khóa với giá trị|Tạo {'name':'Lan','score':8} và đọc khóa score
+Set|Tập hợp phần tử duy nhất|Dùng set([1,1,2]) để loại trùng
+Function|Khối lệnh tái sử dụng khai báo bằng def|Viết def add(a,b): return a+b
+@ Tệp, lỗi và dự án
+with open|Quản lý tệp và tự đóng khi ra khỏi khối|Đọc nội dung bằng with open('data.txt',encoding='utf-8') as f
+try except|Xử lý ngoại lệ dự kiến|Bắt ValueError khi int('abc')
+Module|Tệp hoặc gói cung cấp mã có thể import|Dùng import math rồi gọi math.sqrt(16)
+Class|Khuôn mẫu định nghĩa thuộc tính và hành vi đối tượng|Tạo class Product có __init__ nhận name và price
+CSV|Định dạng dữ liệu bảng dạng văn bản phân cách trường|Dùng csv.DictReader để đọc danh sách sản phẩm

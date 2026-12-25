@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex portal.php
+<FilesMatch "^(config\.php|database\.sql|install\.php|create_admin\.php|seed_demo\.php|seed_data\.php|update_email\.php|email_worker\.php)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(sql|log|ini|bak|dist|bat)$">
+  Require all denied
+</FilesMatch>

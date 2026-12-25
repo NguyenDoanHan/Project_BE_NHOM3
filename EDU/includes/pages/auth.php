@@ -1,0 +1,12 @@
+<?php
+if (current_user()) redirect('/index.php');
+$mode=(string)($_GET['mode']??'');
+$register = $mode === 'register';
+if(in_array($mode,['forgot','reset','verify'],true)){require __DIR__.'/email_auth.php';return;}
+$next = isset($_GET['next']) ? safe_return_url($_GET['next']) : '';
+public_start('Tài khoản');
+?>
+<nav class="public-nav"><a href="/portal.php" class="public-brand">Edu<span>Flow</span></a><a class="btn alt" href="/courses.php">Khám phá khóa học</a></nav>
+<section class="card auth"><h1><?=$register?'Tạo tài khoản EduFlow':'Chào mừng trở lại!'?></h1><p class="muted"><?=$register?'Đăng ký để bắt đầu hành trình học tập.':'Đăng nhập để tiếp tục khóa học của bạn.'?></p><div class="tablinks"><a href="/auth.php" class="<?=$register?'':'active'?>">Đăng nhập</a><a href="/auth.php?mode=register" class="<?=$register?'active':''?>">Đăng ký</a></div>
+<?php if($register): ?><form method="post" action="/action.php"><input type="hidden" name="action" value="register"><?=csrf_field()?><input type="hidden" name="next" value="<?=e($next)?>"><div class="form-row"><label>Họ và tên</label><input class="input" name="name" minlength="2" maxlength="80" required autocomplete="name"></div><div class="form-row"><label>Email</label><input class="input" name="email" type="email" required autocomplete="email"></div><div class="form-row"><label>Mật khẩu (ít nhất 10 ký tự)</label><input class="input" name="password" type="password" minlength="10" required autocomplete="new-password"></div><div class="form-row"><label>Loại tài khoản</label><select name="role"><option value="student">Học viên</option><option value="instructor">Giảng viên (chờ Admin duyệt)</option></select></div><button class="btn full">Tạo tài khoản</button></form><?php else: ?><form method="post" action="/action.php"><input type="hidden" name="action" value="login"><?=csrf_field()?><input type="hidden" name="next" value="<?=e($next)?>"><div class="form-row"><label>Email</label><input class="input" type="email" name="email" required autocomplete="email"></div><div class="form-row"><label>Mật khẩu</label><input class="input" type="password" name="password" required autocomplete="current-password"></div><button class="btn full">Đăng nhập →</button></form><?php endif; ?>
+<?php if(!$register&&email_ready()): ?><p><a href="/auth.php?mode=forgot">Quên mật khẩu?</a></p><?php endif; ?><p class="hint" style="margin-top:16px">Tài khoản Admin được tạo riêng bởi quản trị hệ thống.</p></section><?php public_end(); ?>

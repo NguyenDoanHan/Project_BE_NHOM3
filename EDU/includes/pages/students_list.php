@@ -1,0 +1,7 @@
+<?php
+$u=require_role(['instructor']); $where=$u['role']==='admin'?'':'AND c.instructor_id=?'; $args=$u['role']==='admin'?[]:[$u['id']];
+$rows=all("SELECT e.user_id,e.course_id,e.joined_at,u.name student_name,u.email student_email,c.title course_title,(SELECT COUNT(*) FROM lessons l JOIN chapters ch ON ch.id=l.chapter_id WHERE ch.course_id=c.id) total_lessons,(SELECT COUNT(*) FROM progress p JOIN lessons l ON l.id=p.lesson_id JOIN chapters ch ON ch.id=l.chapter_id WHERE ch.course_id=c.id AND p.user_id=e.user_id) done_lessons FROM enrollments e JOIN courses c ON c.id=e.course_id JOIN users u ON u.id=e.user_id WHERE 1=1 {$where} ORDER BY e.joined_at DESC",$args);
+layout_start('Danh sách học viên','instructor'); page_head('Danh sách học viên','Theo dõi học viên đã đăng ký các khóa học của bạn.');
+?>
+<div class="card"><div class="table-wrap"><table class="table"><thead><tr><th>Học viên</th><th>Email</th><th>Khóa học</th><th>Tiến độ</th><th>Ngày đăng ký</th></tr></thead><tbody><?php foreach($rows as $r): $pct=$r['total_lessons']?round($r['done_lessons']/$r['total_lessons']*100):0; ?><tr><td><?=e($r['student_name'])?></td><td><?=e($r['student_email'])?></td><td><?=e($r['course_title'])?></td><td><div class="progress"><span style="width:<?=$pct?>%"></span></div><?=$r['done_lessons']?>/<?=$r['total_lessons']?> (<?=$pct?>%)</td><td><?=date('d/m/Y',strtotime($r['joined_at']))?></td></tr><?php endforeach; if(!$rows): ?><tr><td colspan="5">Chưa có học viên đăng ký.</td></tr><?php endif; ?></tbody></table></div></div>
+<?php layout_end(); ?>

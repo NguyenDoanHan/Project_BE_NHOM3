@@ -1,0 +1,6 @@
+<?php
+$u=require_role(['admin']); $rows=all('SELECT r.*,u.name author_name,c.title course_title FROM reviews r JOIN users u ON u.id=r.user_id JOIN courses c ON c.id=r.course_id ORDER BY r.created_at DESC');
+layout_start('Kiểm duyệt đánh giá','admin'); page_head('Kiểm duyệt đánh giá','Ẩn các nội dung không phù hợp khỏi trang khóa học.');
+?>
+<div class="card"><div class="table-wrap"><table class="table"><thead><tr><th>Học viên</th><th>Khóa học</th><th>Điểm</th><th>Nội dung</th><th>Trạng thái</th><th></th></tr></thead><tbody><?php foreach($rows as $r): ?><tr><td><?=e($r['author_name'])?></td><td><?=e($r['course_title'])?></td><td><span class="stars"><?=str_repeat('★',(int)$r['rating'])?></span></td><td><?=e($r['body'])?></td><td><?=$r['hidden']?'<span class="tag gray">Đã ẩn</span>':'<span class="tag good">Hiển thị</span>'?></td><td><form method="post" action="/action.php"><?=csrf_field()?><input type="hidden" name="action" value="admin_review_toggle"><input type="hidden" name="review_id" value="<?=e($r['id'])?>"><input type="hidden" name="hidden" value="<?=$r['hidden']?0:1?>"><button class="btn alt sm"><?=$r['hidden']?'Hiện lại':'Ẩn đánh giá'?></button></form></td></tr><?php endforeach; if(!$rows): ?><tr><td colspan="6">Chưa có đánh giá.</td></tr><?php endif; ?></tbody></table></div></div>
+<?php layout_end(); ?>

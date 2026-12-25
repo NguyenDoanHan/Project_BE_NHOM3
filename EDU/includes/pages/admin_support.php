@@ -1,0 +1,6 @@
+<?php
+$u=require_role(['admin']); $rows=all('SELECT t.*,u.name user_name,u.email user_email FROM tickets t JOIN users u ON u.id=t.user_id ORDER BY t.created_at DESC');
+layout_start('Yêu cầu hỗ trợ','admin'); page_head('Yêu cầu hỗ trợ','Phản hồi yêu cầu và cập nhật trạng thái xử lý.');
+?>
+<div class="stack"><?php foreach($rows as $t): ?><div class="card"><div class="flex-between"><div><h3><?=e($t['subject'])?></h3><p class="tiny muted"><?=e($t['user_name'])?> · <?=e($t['user_email'])?> · <?=date('d/m/Y H:i',strtotime($t['created_at']))?></p></div><?=status_badge($t['status'])?></div><p><?=nl2br(e($t['message']))?></p><form method="post" action="/action.php"><?=csrf_field()?><input type="hidden" name="action" value="admin_ticket_reply"><input type="hidden" name="ticket_id" value="<?=e($t['id'])?>"><div class="form-row"><label>Phản hồi</label><textarea name="reply" rows="3"><?=e($t['reply'])?></textarea></div><div class="flex"><select name="status"><option value="open" <?=$t['status']==='open'?'selected':''?>>Đang xử lý</option><option value="closed" <?=$t['status']==='closed'?'selected':''?>>Đã xử lý</option></select><button class="btn">Lưu phản hồi</button></div></form></div><?php endforeach; if(!$rows): ?><div class="card empty">Không có yêu cầu hỗ trợ.</div><?php endif; ?></div>
+<?php layout_end(); ?>

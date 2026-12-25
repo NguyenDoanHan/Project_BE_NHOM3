@@ -1,0 +1,6 @@
+<?php
+$u=require_login(); $tickets=all('SELECT * FROM tickets WHERE user_id=? ORDER BY created_at DESC',[$u['id']]);
+layout_start('Hỗ trợ','student'); page_head('Trung tâm hỗ trợ','Gửi câu hỏi hoặc theo dõi phản hồi từ đội ngũ EduFlow.');
+?>
+<div class="two"><div class="card"><h2>Tạo yêu cầu hỗ trợ</h2><form method="post" action="/action.php"><?=csrf_field()?><input type="hidden" name="action" value="create_ticket"><div class="form-row"><label>Chủ đề</label><input class="input" name="subject" minlength="5" maxlength="120" required></div><div class="form-row"><label>Nội dung</label><textarea name="message" minlength="10" maxlength="3000" required></textarea></div><button class="btn">Gửi yêu cầu</button></form></div><div class="card"><h2>Yêu cầu của tôi</h2><?php foreach($tickets as $t): ?><div class="review"><div class="flex-between"><strong><?=e($t['subject'])?></strong><?=status_badge($t['status'])?></div><p><?=nl2br(e($t['message']))?></p><?php if($t['reply']): ?><div class="banner"><strong>Phản hồi:</strong><br><?=nl2br(e($t['reply']))?></div><?php endif; ?><span class="tiny muted"><?=date('d/m/Y H:i',strtotime($t['created_at']))?></span></div><?php endforeach; if(!$tickets): ?><p class="muted">Bạn chưa gửi yêu cầu nào.</p><?php endif; ?></div></div>
+<?php layout_end(); ?>
